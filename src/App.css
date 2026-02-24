@@ -34,13 +34,17 @@ body{
 }
 
 .cell{
+  display: flex;
   border: 1px solid black;
   width: 35px;
   height: 35px;
+  place-content: center;
+  align-items: center;
 }
 
 .infos{
   display: grid;
+  gap: 10px;
 }
 
 .clicks{
@@ -53,4 +57,5 @@ body{
 .info{
   display: flex;
   justify-content: center;
+  font-size: 30px;
 }
