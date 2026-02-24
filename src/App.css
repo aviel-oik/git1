@@ -1,0 +1,56 @@
+*{
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body{
+  background-color: red;
+}
+
+.layout{
+  background-color: #335086;
+  height: 100vh;
+  display: grid;
+  justify-content: center;
+  align-items: center;
+}
+
+.title{
+  display: flex;
+  justify-content: center;
+  gap: 9px;
+}
+
+#carre{
+  border: 1px solid black;
+  width: 35px;
+  height: 35px;
+}
+
+.grid-layout{
+  display: grid;
+  grid-template-columns: repeat(10, 1fr);
+  grid-template-rows: repeat(10, 1fr);
+}
+
+.cell{
+  border: 1px solid black;
+  width: 35px;
+  height: 35px;
+}
+
+.infos{
+  display: grid;
+}
+
+.clicks{
+  display: flex;
+  gap: 9px;
+  justify-content: center;
+
+}
+
+.info{
+  display: flex;
+  justify-content: center;
+}
